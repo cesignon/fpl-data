@@ -1,1 +1,1 @@
-{"fetched_at_utc":"2026-12-19T11:29:25Z","current_gw":15,"next_gw":16,"team_id":7344682,"league_id":960192,"failures":["entry/7344682/: HTTP Error 503: Service Unavailable","entry/7344682/history/: HTTP Error 503: Service Unavailable","leagues-classic/960192/standings/?page_standings=1: HTTP Error 503: Service Unavailable"]}
+{"fetched_at_utc":"2026-12-19T16:30:37Z","current_gw":16,"next_gw":17,"team_id":7344682,"league_id":960192,"failures":[]}
